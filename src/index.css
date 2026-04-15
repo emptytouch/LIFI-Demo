@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input[type='number'] {
+  color: #000;
+  -webkit-text-fill-color: #000;
+}
